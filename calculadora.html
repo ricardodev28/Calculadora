@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora - Fundamentos de Lógica</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Calculadora</h1>
+        <div class="calculadora">
+            <!-- Display da calculadora -->
+            <div class="display">
+                <input type="text" id="display" readonly value="0">
+            </div>
+            
+            <!-- Botões da calculadora -->
+            <div class="botoes">
+                <!-- Primeira linha: Limpar e operadores -->
+                <button class="btn btn-clear" onclick="limpar()">C</button>
+                <button class="btn btn-clear" onclick="limparTudo()">CE</button>
+                <button class="btn btn-operator" onclick="inserirOperador('/')">/</button>
+                <button class="btn btn-operator" onclick="inserirOperador('*')">×</button>
+                
+                <!-- Segunda linha: Números 7-9 e subtração -->
+                <button class="btn btn-number" onclick="inserirNumero('7')">7</button>
+                <button class="btn btn-number" onclick="inserirNumero('8')">8</button>
+                <button class="btn btn-number" onclick="inserirNumero('9')">9</button>
+                <button class="btn btn-operator" onclick="inserirOperador('-')">-</button>
+                
+                <!-- Terceira linha: Números 4-6 e adição -->
+                <button class="btn btn-number" onclick="inserirNumero('4')">4</button>
+                <button class="btn btn-number" onclick="inserirNumero('5')">5</button>
+                <button class="btn btn-number" onclick="inserirNumero('6')">6</button>
+                <button class="btn btn-operator" onclick="inserirOperador('+')">+</button>
+                
+                <!-- Quarta linha: Números 1-3 e igual -->
+                <button class="btn btn-number" onclick="inserirNumero('1')">1</button>
+                <button class="btn btn-number" onclick="inserirNumero('2')">2</button>
+                <button class="btn btn-number" onclick="inserirNumero('3')">3</button>
+                <button class="btn btn-equals" onclick="calcular()" rowspan="2">=</button>
+                
+                <!-- Quinta linha: Zero e ponto decimal -->
+                <button class="btn btn-number btn-zero" onclick="inserirNumero('0')">0</button>
+                <button class="btn btn-number" onclick="inserirDecimal()">.</button>
+            </div>
+        </div>
+        
+        <!-- Seção de explicação dos conceitos -->
+        <div class="explicacao">
+            <h2>Conceitos de Lógica de Programação Aplicados</h2>
+            <ul>
+                <li><strong>Variáveis:</strong> Armazenam valores (ex: displayValue, operador)</li>
+                <li><strong>Funções:</strong> Blocos de código reutilizáveis (ex: inserirNumero, calcular)</li>
+                <li><strong>Condicionais:</strong> if/else para tomar decisões</li>
+                <li><strong>Operadores:</strong> +, -, *, / para cálculos matemáticos</li>
+                <li><strong>Eventos:</strong> onclick para interação do usuário</li>
+            </ul>
+        </div>
+    </div>
+    
+    <script src="calculadora.js"></script>
+</body>
+</html>
+
+
